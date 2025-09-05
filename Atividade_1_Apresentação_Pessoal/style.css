@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+main{
+    padding: 20px;
+}
+.titulo{
+    background: rgb(232, 207, 232);
+    padding: 15px;
+    text-align: center;
+}
+.conteúdo{
+    display:flex;
+    gap: 20px;
+}
+
+.texto{
+    flex: 1;
+}
+
+.imagem{
+    flex: 1;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+ @media (max-width:600px){
+    .conteudo{
+        flex-direction: column;
+    }
+    p{
+        text-align: center;
+    }
+    img{
+        
+         margin-top: 600px;
+    }
+}

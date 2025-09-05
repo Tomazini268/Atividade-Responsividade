@@ -1,0 +1,74 @@
+.container{
+    display: flex; /* Ativa o flexbox para organizar os elementos filhos em linha*/
+    flex-wrap: wrap; /* Faz os itens quebrarem para a proxima linha quando nao couberem na tela*/
+    justify-content: space-around; /* Distribui os itens e deixa espaço igual entre eles*/
+    padding: 20px;/* Espaçamento Interno em todos os lados das dvis(Filhos)*/
+    max-width: 1200px; /* Define uma largura maxima do container*/
+    margin: 0 auto; /* Centraliza o container horizontalmente na tela*/
+}
+
+.fotos{
+    width: 25%; /* Cada foto ocupa até 30% largura do container (div pai)*/
+    background-color: #fff;
+    border: 4px solid #ddd;
+    padding: 20px; /* Espaçamento Interno para afastar o conteudo da boreda*/
+    margin-bottom: 20px; /* Espaçamento de baixo de cada polaroid para se´parar os itens*/
+    display: flex; /* Torna o peoduto também em um container flexbox*/
+    flex-direction: column;
+    justify-content: space-around;
+
+}
+
+.fotos img{
+    width: 100%; /* Faz a imagem ocupar toda a largura do produto*/
+    height: auto; /*Ajusta a altura proporcionalmente para não distorcer a imagem*/
+
+}
+h1{
+    margin: 0;
+    text-align: center;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.fotos h2{
+
+    margin: 0;
+    text-align: center;
+    color: black;
+    font-family: Verdana, Geneva
+    Tahoma, sans-serif;
+}
+
+.fotos p{
+    margin: 0;
+    text-align: center;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+@media(max-width:768px){
+    .fotos{
+        width: 30%;
+        background-color: #fff;
+        border: 4px solid #ddd;
+        padding: 20px;
+        margin-bottom: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+}
+
+@media(max-width:600px){
+    .fotos{
+        width: 40%;
+        background-color: #fff;
+        border: 4px solid #ddd;
+        padding: 20px;
+        margin-bottom: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+}
